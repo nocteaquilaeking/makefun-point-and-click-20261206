@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>THE LAST LIGHT — a lighthouse keeper's final night</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #05060f;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #f2e6c9;
+  }
+  h1 {
+    font-size: 15px;
+    letter-spacing: 0.35em;
+    font-weight: normal;
+    color: #c9a227;
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
+  }
+  #wrap {
+    width: min(1280px, 100vw);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #0a0e2a;
+  }
+  p.hint {
+    font-size: 13px;
+    color: #8a8fa8;
+    margin: 10px 0 0 0;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <h1 id="title">THE LAST LIGHT</h1>
+  <div id="wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+  </div>
+  <p class="hint">Point and click: look, take, talk, use. Light the lantern — it reveals what the dark hides. Sound on for the storm.</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
